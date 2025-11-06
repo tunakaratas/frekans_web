@@ -1,0 +1,99 @@
+{
+    "site": {
+        "name": "Frekans İyileştirme",
+        "title": "Frekans İyileştirme - Hastalık Frekans Terapisi"
+    },
+    "nav": {
+        "home": "Ana Sayfa",
+        "diseases": "Hastalıklar",
+        "settings": "Ayarlar",
+        "about": "Hakkında"
+    },
+    "home": {
+        "hero_title": "Frekans İyileştirme Terapisi",
+        "hero_subtitle": "Sağlık yolculuğunuz için tasarlanmış profesyonel terapötik frekans seansları",
+        "browse_diseases": "Hastalıklara Göz At",
+        "learn_more": "Daha Fazla Bilgi",
+        "features_title": "Kapsamlı Terapi Platformu",
+        "features_subtitle": "Profesyonel kalitede frekans terapi çözümleri",
+        "feature_audio_title": "Yüksek Kaliteli Ses Seansları",
+        "feature_audio_desc": "Terapötik etkinlik için optimize edilmiş profesyonel kare dalga frekans seansları",
+        "feature_extensive_title": "Kapsamlı Hastalık Kütüphanesi",
+        "feature_extensive_desc": "Çok sayıda tıbbi durum için terapötik frekans koleksiyonu",
+        "feature_player_title": "Profesyonel Ses Oynatıcı",
+        "feature_player_desc": "Kesintisiz oturum yönetimi ve ilerleme takibi ile gelişmiş oynatma kontrolleri",
+        "stat_diseases": "Tıbbi Durumlar",
+        "stat_sessions": "Frekans Seansları",
+        "stat_minutes": "Toplam Dakika",
+        "cta_title": "Terapi Yolculuğunuza Başlayın",
+        "cta_desc": "Kapsamlı kütüphanemizi keşfedin ve ihtiyaçlarınız için doğru frekans terapisini bulun",
+        "get_started": "Başlayın"
+    },
+    "diseases": {
+        "title": "Hastalıklar",
+        "subtitle": "Terapötik frekans seanslarına erişmek için bir hastalığa göz atın ve seçin",
+        "no_diseases": "Hastalık bulunamadı.",
+        "search_placeholder": "Hastalıklarda ara...",
+        "name": "Hastalık Adı",
+        "description": "Açıklama",
+        "no_results": "Aramanıza uyan hastalık bulunamadı.",
+        "no_description": "Açıklama mevcut değil"
+    },
+    "disease": {
+        "title": "Frekans Dosyaları",
+        "back": "Hastalıklara Dön",
+        "sessions": "Seanslar",
+        "minutes": "Dakika",
+        "no_audio": "Bu hastalık için ses dosyası bulunmuyor.",
+        "no_sessions_title": "Frekans Seansı Mevcut Değil",
+        "play": "Oynat",
+        "pause": "Duraklat",
+        "duration": "Süre",
+        "frequency": "Frekans"
+    },
+    "settings": {
+        "title": "Ayarlar",
+        "subtitle": "Platform deneyiminizi özelleştirin",
+        "language_title": "Dil Tercihleri",
+        "language": "Dil",
+        "language_help": "Arayüz için tercih ettiğiniz dili seçin",
+        "select_language": "Dil Seçin",
+        "theme": "Tema",
+        "select_theme": "Tema Seçin",
+        "light": "Açık",
+        "dark": "Koyu",
+        "save": "Ayarları Kaydet",
+        "cancel": "İptal"
+    },
+    "about": {
+        "title": "Frekans İyileştirme Hakkında",
+        "subtitle": "Profesyonel terapötik frekans platformu",
+        "overview_title": "Platform Genel Bakışı",
+        "overview_text": "Frekans İyileştirme Terapisi, geniş bir yelpazedeki tıbbi durumlar için terapötik frekans seansları sağlamak üzere tasarlanmış kapsamlı bir dijital platformdur. Sistemimiz, terapötik etkinlik için optimize edilmiş bilimsel olarak formüle edilmiş kare dalga frekanslarını kullanmaktadır.",
+        "technology_title": "Teknoloji ve Metodoloji",
+        "technology_text": "Her frekans seansı, tutarlı ve güvenilir terapötik çıktı sağlayan kesin kare dalga algoritmaları kullanılarak üretilir. Seanslar 3 dakikalık sürelere standartlaştırılmıştır, kullanıcı kolaylığını korurken optimal terapötik maruz kalma sağlar.",
+        "features_title": "Temel Özellikler",
+        "feature_1": "Kapsamlı tıbbi durum kütüphanesi",
+        "feature_2": "Her durum için birden fazla frekans seansı",
+        "feature_3": "Profesyonel kalitede ses kalitesi",
+        "feature_4": "Gelişmiş oynatma kontrolleri",
+        "feature_5": "Sezgisel kullanıcı arayüzü",
+        "info_title": "Platform Bilgileri",
+        "version": "Sürüm",
+        "platform": "Platform",
+        "compatibility": "Uyumluluk",
+        "usage_title": "Kullanım Kılavuzu",
+        "usage_text": "Kütüphanemizden bir tıbbi durum seçin, bir frekans seansı seçin ve optimal terapötik deneyim için profesyonel ses oynatıcımızı kullanın.",
+        "usage_step1_title": "Durum Seçin",
+        "usage_step1_text": "Kütüphanemize göz atın ve keşfetmek istediğiniz bir tıbbi durum seçin.",
+        "usage_step2_title": "Seans Seçin",
+        "usage_step2_text": "Mevcut seçeneklerden bir frekans seansı seçin.",
+        "usage_step3_title": "Terapiyi Başlatın",
+        "usage_step3_text": "Optimal terapötik deneyim için profesyonel ses oynatıcımızı kullanın."
+    },
+    "footer": {
+        "rights": "Tüm hakları saklıdır."
+    }
+}
+
+

@@ -1,0 +1,98 @@
+{
+    "site": {
+        "name": "Frequency Healing",
+        "title": "Frequency Healing - Disease Frequency Therapy"
+    },
+    "nav": {
+        "home": "Home",
+        "diseases": "Diseases",
+        "settings": "Settings",
+        "about": "About"
+    },
+    "home": {
+        "hero_title": "Frequency Healing Therapy",
+        "hero_subtitle": "Professional therapeutic frequency sessions designed for your wellness journey",
+        "browse_diseases": "Browse Diseases",
+        "learn_more": "Learn More",
+        "features_title": "Comprehensive Therapy Platform",
+        "features_subtitle": "Professional-grade frequency therapy solutions",
+        "feature_audio_title": "High-Quality Audio Sessions",
+        "feature_audio_desc": "Professional square wave frequency sessions optimized for therapeutic effectiveness",
+        "feature_extensive_title": "Extensive Disease Library",
+        "feature_extensive_desc": "Comprehensive collection of therapeutic frequencies for numerous medical conditions",
+        "feature_player_title": "Professional Audio Player",
+        "feature_player_desc": "Advanced playback controls with seamless session management and progress tracking",
+        "stat_diseases": "Medical Conditions",
+        "stat_sessions": "Frequency Sessions",
+        "stat_minutes": "Total Minutes",
+        "cta_title": "Begin Your Therapy Journey",
+        "cta_desc": "Explore our comprehensive library and discover the right frequency therapy for your needs",
+        "get_started": "Get Started"
+    },
+    "diseases": {
+        "title": "Diseases",
+        "subtitle": "Browse and select a disease to access therapeutic frequency sessions",
+        "no_diseases": "No diseases found.",
+        "search_placeholder": "Search diseases...",
+        "name": "Disease Name",
+        "description": "Description",
+        "no_results": "No diseases found matching your search."
+    },
+    "disease": {
+        "title": "Frequency Files",
+        "back": "Back to Diseases",
+        "sessions": "Sessions",
+        "minutes": "Minutes",
+        "no_audio": "No audio files available for this disease.",
+        "no_sessions_title": "No Frequency Sessions Available",
+        "play": "Play",
+        "pause": "Pause",
+        "duration": "Duration",
+        "frequency": "Frequency"
+    },
+    "settings": {
+        "title": "Settings",
+        "subtitle": "Customize your platform experience",
+        "language_title": "Language Preferences",
+        "language": "Language",
+        "language_help": "Select your preferred language for the interface",
+        "select_language": "Select Language",
+        "theme": "Theme",
+        "select_theme": "Select Theme",
+        "light": "Light",
+        "dark": "Dark",
+        "save": "Save Settings",
+        "cancel": "Cancel"
+    },
+    "about": {
+        "title": "About Frequency Healing",
+        "subtitle": "Professional therapeutic frequency platform",
+        "overview_title": "Platform Overview",
+        "overview_text": "Frequency Healing Therapy is a comprehensive digital platform designed to provide therapeutic frequency sessions for a wide range of medical conditions. Our system utilizes scientifically-formulated square wave frequencies that are optimized for therapeutic effectiveness.",
+        "technology_title": "Technology & Methodology",
+        "technology_text": "Each frequency session is generated using precise square wave algorithms, ensuring consistent and reliable therapeutic output. Sessions are standardized at 3-minute durations, allowing for optimal therapeutic exposure while maintaining user convenience.",
+        "features_title": "Key Features",
+        "feature_1": "Extensive library of medical conditions",
+        "feature_2": "Multiple frequency sessions per condition",
+        "feature_3": "Professional-grade audio quality",
+        "feature_4": "Advanced playback controls",
+        "feature_5": "Intuitive user interface",
+        "info_title": "Platform Information",
+        "version": "Version",
+        "platform": "Platform",
+        "compatibility": "Compatibility",
+        "usage_title": "Usage Guidelines",
+        "usage_text": "Select a medical condition from our library, choose a frequency session, and use our professional audio player for optimal therapeutic experience.",
+        "usage_step1_title": "Select Condition",
+        "usage_step1_text": "Browse our library and select a medical condition you want to explore.",
+        "usage_step2_title": "Choose Session",
+        "usage_step2_text": "Select a frequency session from the available options.",
+        "usage_step3_title": "Start Therapy",
+        "usage_step3_text": "Use our professional audio player for optimal therapeutic experience."
+    },
+    "footer": {
+        "rights": "All rights reserved."
+    }
+}
+
+

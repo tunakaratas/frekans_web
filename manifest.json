@@ -1,0 +1,30 @@
+{
+  "name": "Frequency Healing",
+  "short_name": "Frequency",
+  "description": "Therapeutic frequency sessions for various medical conditions",
+  "start_url": "/frekans_web/index.php",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait",
+  "scope": "/frekans_web/",
+  "icons": [
+    {
+      "src": "/frekans_web/assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/frekans_web/assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["medical", "health"],
+  "lang": "tr",
+  "dir": "ltr",
+  "prefer_related_applications": false
+}
+

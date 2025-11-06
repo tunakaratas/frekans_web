@@ -1,0 +1,14 @@
+.env
+.env.local
+.env.*.local
+*.log
+logs/
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
